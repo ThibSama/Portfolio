@@ -3,5 +3,5 @@ node_modules
 # public/font
 # public/images
 # public/ressources
-public/css/output.css
+# public/css/output.css
 # dist/
